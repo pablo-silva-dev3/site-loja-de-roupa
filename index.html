@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vértice Conceito — Moda Unissex</title>
+
+<!-- GTM placeholder -->
+<!-- <script>(function(w,d,s,l,i){...})(window,document,'script','dataLayer','GTM-XXXXXX');</script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --preto: #111111;
+    --grafite: #2c2c2c;
+    --grafite-med: #555555;
+    --cinza-claro: #e8e6e1;
+    --cinza-fundo: #f5f3ef;
+    --branco: #fafaf8;
+    --bege: #ede9e2;
+    --linha: rgba(17,17,17,0.12);
+    --transicao: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    background: var(--branco);
+    color: var(--preto);
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ========================
+     HEADER / NAV
+  ======================== */
+  header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.4rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(250,250,248,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--linha);
+    transition: padding var(--transicao);
+  }
+
+  .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.35rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--preto);
+    text-decoration: none;
+  }
+
+  .logo span {
+    font-weight: 300;
+    font-style: italic;
+    letter-spacing: 0.06em;
+  }
+
+  .cta-header {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--preto);
+    text-decoration: none;
+    padding: 0.6rem 1.6rem;
+    border: 1px solid var(--preto);
+    transition: background var(--transicao), color var(--transicao);
+  }
+
+  .cta-header:hover {
+    background: var(--preto);
+    color: var(--branco);
+  }
+
+  /* ========================
+     HERO / BANNER PRINCIPAL
+  ======================== */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 5rem;
+  }
+
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 6rem 4rem 6rem 6rem;
+    background: var(--bege);
+  }
+
+  .hero-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--grafite-med);
+    margin-bottom: 2.4rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 2rem;
+    height: 1px;
+    background: var(--grafite-med);
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.2rem, 6vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.06;
+    letter-spacing: -0.01em;
+    margin-bottom: 2rem;
+    color: var(--preto);
+  }
+
+  .hero-title em {
+    font-style: italic;
+    font-weight: 300;
+  }
+
+  .hero-sub {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: var(--grafite-med);
+    max-width: 28rem;
+    margin-bottom: 3.5rem;
+    font-weight: 300;
+  }
+
+  .cta-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--branco);
+    background: var(--preto);
+    text-decoration: none;
+    padding: 1.1rem 2.8rem;
+    transition: background var(--transicao), transform var(--transicao);
+    width: fit-content;
+  }
+
+  .cta-primary:hover {
+    background: var(--grafite);
+    transform: translateY(-2px);
+  }
+
+  .cta-primary svg {
+    transition: transform var(--transicao);
+  }
+
+  .cta-primary:hover svg {
+    transform: translateX(4px);
+  }
+
+  .hero-visual {
+    background: var(--cinza-fundo);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  /* Visual placeholder — substituir por imagem real */
+  .hero-img-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(160deg, #d9d4cc 0%, #b8b2a8 60%, #9e9890 100%);
+    position: absolute;
+    inset: 0;
+  }
+
+  .hero-img-text {
+    position: relative;
+    z-index: 2;
+    padding: 3rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .hero-img-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 7rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.15);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    user-select: none;
+  }
+
+  .hero-badge {
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    padding: 0.5rem 1rem;
+    border: 1px solid rgba(255,255,255,0.3);
+    backdrop-filter: blur(4px);
+  }
+
+  /* ========================
+     TAGLINE BAR
+  ======================== */
+  .tagline-bar {
+    background: var(--preto);
+    padding: 1.3rem 3rem;
+    overflow: hidden;
+  }
+
+  .tagline-track {
+    display: flex;
+    gap: 4rem;
+    animation: scroll-tag 24s linear infinite;
+    white-space: nowrap;
+  }
+
+  @keyframes scroll-tag {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  .tagline-item {
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.55);
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-shrink: 0;
+  }
+
+  .tagline-dot {
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.35);
+  }
+
+  /* ========================
+     COLEÇÕES
+  ======================== */
+  .colecoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .colecao-bloco {
+    position: relative;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 3.5rem;
+    cursor: pointer;
+    overflow: hidden;
+    text-decoration: none;
+  }
+
+  .colecao-bg {
+    position: absolute;
+    inset: 0;
+    transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .colecao-masculina .colecao-bg {
+    background: linear-gradient(180deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+  }
+
+  .colecao-feminina .colecao-bg {
+    background: linear-gradient(180deg, #c8c2b8 0%, #ded8ce 50%, #c8c2b8 100%);
+  }
+
+  .colecao-bloco:hover .colecao-bg {
+    transform: scale(1.03);
+  }
+
+  .colecao-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.1) 60%, transparent 100%);
+  }
+
+  .colecao-feminina .colecao-overlay {
+    background: linear-gradient(0deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.05) 60%, transparent 100%);
+  }
+
+  .colecao-content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .colecao-tag {
+    font-size: 0.65rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .colecao-masculina .colecao-tag { color: rgba(255,255,255,0.55); }
+  .colecao-feminina .colecao-tag { color: rgba(17,17,17,0.5); }
+
+  .colecao-tag::before {
+    content: '';
+    display: block;
+    width: 1.5rem;
+    height: 1px;
+  }
+
+  .colecao-masculina .colecao-tag::before { background: rgba(255,255,255,0.4); }
+  .colecao-feminina .colecao-tag::before { background: rgba(17,17,17,0.35); }
+
+  .colecao-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.5rem, 4vw, 3.8rem);
+    font-weight: 300;
+    line-height: 1.05;
+    margin-bottom: 1.5rem;
+  }
+
+  .colecao-masculina .colecao-title { color: var(--branco); }
+  .colecao-feminina .colecao-title { color: var(--preto); }
+
+  .colecao-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    transition: gap var(--transicao);
+  }
+
+  .colecao-masculina .colecao-link { color: rgba(255,255,255,0.8); }
+  .colecao-feminina .colecao-link { color: var(--preto); }
+
+  .colecao-bloco:hover .colecao-link { gap: 1.4rem; }
+
+  .colecao-decor {
+    position: absolute;
+    top: 3rem;
+    right: 3rem;
+    z-index: 2;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+
+  .colecao-masculina .colecao-decor { color: rgba(255,255,255,0.2); }
+  .colecao-feminina .colecao-decor { color: rgba(17,17,17,0.2); }
+
+  /* Padrões geométricos decorativos */
+  .geo-pattern {
+    position: absolute;
+    z-index: 1;
+    opacity: 0.06;
+  }
+
+  /* ========================
+     VITRINE / PRODUTOS
+  ======================== */
+  .vitrine-section {
+    padding: 7rem 5rem;
+    background: var(--branco);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 4rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--linha);
+  }
+
+  .section-eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--grafite-med);
+    margin-bottom: 0.8rem;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--preto);
+  }
+
+  .section-title em {
+    font-style: italic;
+  }
+
+  .section-count {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--grafite-med);
+  }
+
+  .produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .produto-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .produto-img {
+    position: relative;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    background: var(--cinza-fundo);
+    margin-bottom: 1.5rem;
+  }
+
+  /* Placeholders de produto — substituir por <img> real */
+  .produto-img-bg {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .produto-card:hover .produto-img-bg {
+    transform: scale(1.04);
+  }
+
+  /* Cores dos fundos dos produtos */
+  .prod-1 .produto-img-bg { background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%); }
+  .prod-2 .produto-img-bg { background: linear-gradient(135deg, #e0dbd2 0%, #ccc6bc 100%); }
+  .prod-3 .produto-img-bg { background: linear-gradient(135deg, #3d3832 0%, #2a2620 100%); }
+  .prod-4 .produto-img-bg { background: linear-gradient(135deg, #dbd5cc 0%, #c5bdb3 100%); }
+
+  .produto-tag-novo {
+    position: absolute;
+    top: 1.2rem;
+    left: 1.2rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--branco);
+    background: var(--preto);
+    padding: 0.3rem 0.75rem;
+    z-index: 2;
+  }
+
+  .produto-ref {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.08);
+    line-height: 1;
+    user-select: none;
+    z-index: 1;
+  }
+
+  .prod-2 .produto-ref,
+  .prod-4 .produto-ref {
+    color: rgba(0,0,0,0.06);
+  }
+
+  .produto-info { flex: 1; }
+
+  .produto-genero {
+    font-size: 0.62rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--grafite-med);
+    margin-bottom: 0.4rem;
+  }
+
+  .produto-nome {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--preto);
+    margin-bottom: 0.4rem;
+    line-height: 1.3;
+  }
+
+  .produto-desc {
+    font-size: 0.78rem;
+    color: var(--grafite-med);
+    margin-bottom: 1.2rem;
+    line-height: 1.6;
+  }
+
+  .produto-preco {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--preto);
+    margin-bottom: 1.3rem;
+    letter-spacing: 0.03em;
+  }
+
+  .btn-reservar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    width: 100%;
+    padding: 0.85rem 1.5rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--preto);
+    background: transparent;
+    border: 1px solid var(--preto);
+    cursor: pointer;
+    transition: background var(--transicao), color var(--transicao), transform var(--transicao);
+    font-family: 'Barlow', sans-serif;
+    font-weight: 400;
+  }
+
+  .btn-reservar:hover {
+    background: var(--preto);
+    color: var(--branco);
+    transform: translateY(-1px);
+  }
+
+  .btn-reservar svg {
+    transition: transform var(--transicao);
+  }
+
+  .btn-reservar:hover svg { transform: translateX(3px); }
+
+  /* Estado reservado */
+  .btn-reservar.reservado {
+    background: var(--preto);
+    color: var(--branco);
+    cursor: default;
+    transform: none;
+  }
+
+  /* ========================
+     MANIFESTO / BRAND STORY
+  ======================== */
+  .manifesto {
+    padding: 8rem 5rem;
+    background: var(--bege);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .manifesto-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--grafite-med);
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    align-self: flex-start;
+    margin-top: 0.5rem;
+  }
+
+  .manifesto-body {
+    max-width: 48rem;
+  }
+
+  .manifesto-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.9rem, 3.5vw, 3rem);
+    font-weight: 300;
+    line-height: 1.25;
+    color: var(--preto);
+    margin-bottom: 2.5rem;
+  }
+
+  .manifesto-quote em {
+    font-style: italic;
+  }
+
+  .manifesto-text {
+    font-size: 0.85rem;
+    line-height: 1.9;
+    color: var(--grafite-med);
+    max-width: 38rem;
+  }
+
+  /* ========================
+     CTA FINAL
+  ======================== */
+  .cta-final {
+    padding: 9rem 5rem;
+    background: var(--preto);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-final-bg {
+    position: absolute;
+    inset: 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.03);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: -0.05em;
+    user-select: none;
+    line-height: 1;
+  }
+
+  .cta-final-eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 2rem;
+    position: relative;
+  }
+
+  .cta-final-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.8rem, 5vw, 5rem);
+    font-weight: 300;
+    color: var(--branco);
+    line-height: 1.1;
+    margin-bottom: 2.5rem;
+    position: relative;
+  }
+
+  .cta-final-title em { font-style: italic; }
+
+  .cta-final-sub {
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 3.5rem;
+    max-width: 28rem;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+    position: relative;
+  }
+
+  .cta-branco {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--preto);
+    background: var(--branco);
+    text-decoration: none;
+    padding: 1.1rem 3rem;
+    transition: background var(--transicao), transform var(--transicao);
+    position: relative;
+  }
+
+  .cta-branco:hover {
+    background: var(--cinza-claro);
+    transform: translateY(-2px);
+  }
+
+  /* ========================
+     FOOTER
+  ======================== */
+  footer {
+    background: var(--preto);
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding: 3rem 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.8);
+  }
+
+  .footer-logo span {
+    font-weight: 300;
+    font-style: italic;
+  }
+
+  .footer-copy {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.3);
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .footer-links a {
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+    transition: color var(--transicao);
+  }
+
+  .footer-links a:hover { color: rgba(255,255,255,0.75); }
+
+  /* ========================
+     ANIMAÇÕES DE ENTRADA
+  ======================== */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.75s ease, transform 0.75s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ========================
+     TOAST DE CONFIRMAÇÃO
+  ======================== */
+  .toast {
+    position: fixed;
+    bottom: 2.5rem;
+    right: 2.5rem;
+    background: var(--preto);
+    color: var(--branco);
+    padding: 1rem 1.8rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    z-index: 999;
+    transform: translateY(120%);
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    pointer-events: none;
+  }
+
+  .toast.show { transform: translateY(0); }
+
+  /* ========================
+     RESPONSIVE
+  ======================== */
+  @media (max-width: 1024px) {
+    header { padding: 1.2rem 2rem; }
+
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-text { padding: 5rem 2.5rem 4rem; }
+    .hero-visual { min-height: 55vw; }
+
+    .colecoes { grid-template-columns: 1fr; }
+    .colecao-bloco { min-height: 55vw; }
+
+    .vitrine-section { padding: 5rem 2.5rem; }
+    .produtos-grid { grid-template-columns: repeat(2, 1fr); }
+
+    .manifesto { grid-template-columns: 1fr; gap: 2rem; padding: 5rem 2.5rem; }
+    .manifesto-label { writing-mode: horizontal-tb; transform: none; }
+
+    .cta-final { padding: 6rem 2.5rem; }
+    footer { padding: 2.5rem 2rem; flex-direction: column; gap: 1.5rem; text-align: center; }
+    .footer-links { justify-content: center; }
+  }
+
+  @media (max-width: 640px) {
+    .produtos-grid { grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .vitrine-section { padding: 4rem 1.5rem; }
+    .hero-text { padding: 5rem 1.5rem 3.5rem; }
+    .cta-final { padding: 5rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Toast de reserva -->
+<div class="toast" id="toast">✓ &nbsp;Peça reservada com sucesso</div>
+
+<!-- =====================
+     HEADER
+===================== -->
+<header>
+  <!-- Substituir pelo logo oficial se houver -->
+  <a class="logo" href="#">Vértice <span>Conceito</span></a>
+  <a class="cta-header" href="#vitrine">Ver Coleção</a>
+</header>
+
+<!-- =====================
+     HERO
+===================== -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Coleção Verão 26</div>
+
+    <!-- A/B Headline 1 (padrão): -->
+    <h1 class="hero-title">
+      Forma que<br><em>define</em><br>quem você é
+    </h1>
+    <!--
+      A/B Headline 2: <h1 class="hero-title">A roupa como<br><em>extensão</em><br>de identidade</h1>
+      A/B Headline 3: <h1 class="hero-title">Simplicidade<br>que fala <em>mais</em><br>alto</h1>
+    -->
+
+    <p class="hero-sub">
+      Peças construídas para durar — no tecido e no tempo. Unissex por essência, com acabamento que poucos notam mas todos sentem.
+    </p>
+
+    <a class="cta-primary" href="#vitrine">
+      Quero explorar a coleção
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+
+  <div class="hero-visual">
+    <!-- Substituir por <img src="hero-foto.jpg" alt="Modelo Vértice Conceito" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0"> -->
+    <div class="hero-img-placeholder"></div>
+    <div class="hero-img-text">
+      <div class="hero-img-label">V</div>
+      <div class="hero-badge">SS — 26</div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================
+     TAGLINE BAR
+===================== -->
+<div class="tagline-bar">
+  <div class="tagline-track">
+    <!-- Repetir para efeito de loop infinito -->
+    <span class="tagline-item">Algodão Premium <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Corte Unissex <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Costura Artesanal <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Edição Limitada <span class="tagline-dot"></span></span>
+    <span class="tagline-item">São Paulo — Brasil <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Desde 2018 <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Algodão Premium <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Corte Unissex <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Costura Artesanal <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Edição Limitada <span class="tagline-dot"></span></span>
+    <span class="tagline-item">São Paulo — Brasil <span class="tagline-dot"></span></span>
+    <span class="tagline-item">Desde 2018 <span class="tagline-dot"></span></span>
+  </div>
+</div>
+
+<!-- =====================
+     COLEÇÕES
+===================== -->
+<section class="colecoes">
+
+  <!-- MASCULINO -->
+  <a class="colecao-bloco colecao-masculina" href="#vitrine">
+    <div class="colecao-bg"></div>
+    <div class="colecao-overlay"></div>
+    <!-- Substituir fundo por imagem: <img src="colecao-masculina.jpg" ...> -->
+
+    <div class="colecao-decor">Masculino — SS26</div>
+
+    <div class="colecao-content reveal">
+      <div class="colecao-tag">Masculino</div>
+      <h2 class="colecao-title">
+        Estrutura<br>e <em>precisão</em>
+      </h2>
+      <div class="colecao-link">
+        Explorar coleção
+        <svg width="18" height="10" viewBox="0 0 18 10" fill="none">
+          <path d="M1 5H17M17 5L13 1M17 5L13 9" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </a>
+
+  <!-- FEMININO -->
+  <a class="colecao-bloco colecao-feminina" href="#vitrine">
+    <div class="colecao-bg"></div>
+    <div class="colecao-overlay"></div>
+    <!-- Substituir fundo por imagem: <img src="colecao-feminina.jpg" ...> -->
+
+    <div class="colecao-decor">Feminino — SS26</div>
+
+    <div class="colecao-content reveal">
+      <div class="colecao-tag">Feminino</div>
+      <h2 class="colecao-title">
+        Fluidez<br>e <em>presença</em>
+      </h2>
+      <div class="colecao-link">
+        Explorar coleção
+        <svg width="18" height="10" viewBox="0 0 18 10" fill="none">
+          <path d="M1 5H17M17 5L13 1M17 5L13 9" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </a>
+
+</section>
+
+<!-- =====================
+     VITRINE — 4 PRODUTOS
+===================== -->
+<section class="vitrine-section" id="vitrine">
+  <div class="section-header reveal">
+    <div>
+      <div class="section-eyebrow">Vitrine SS26</div>
+      <h2 class="section-title">Destaques da<br><em>nova coleção</em></h2>
+    </div>
+    <span class="section-count">04 peças</span>
+  </div>
+
+  <div class="produtos-grid">
+
+    <!-- Produto 01 — substituir dados conforme necessário -->
+    <div class="produto-card prod-1 reveal">
+      <div class="produto-img">
+        <div class="produto-img-bg"></div>
+        <div class="produto-tag-novo">Novo</div>
+        <div class="produto-ref">01</div>
+      </div>
+      <div class="produto-info">
+        <div class="produto-genero">Unissex</div>
+        <h3 class="produto-nome">Blazer Oversize Preto</h3>
+        <p class="produto-desc">Lã 100% — corte reto com ombros estruturados. Dois bolsos frontais.</p>
+        <div class="produto-preco">R$ 890</div>
+        <button class="btn-reservar" onclick="reservar(this)">
+          Reservar esta peça
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7H12M12 7L8 3M12 7L8 11" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Produto 02 -->
+    <div class="produto-card prod-2 reveal">
+      <div class="produto-img">
+        <div class="produto-img-bg"></div>
+        <div class="produto-ref">02</div>
+      </div>
+      <div class="produto-info">
+        <div class="produto-genero">Feminino</div>
+        <h3 class="produto-nome">Calça Palazzo Areia</h3>
+        <p class="produto-desc">Viscose fluida — cintura alta, barra larga. Elástico interno.</p>
+        <div class="produto-preco">R$ 520</div>
+        <button class="btn-reservar" onclick="reservar(this)">
+          Reservar esta peça
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7H12M12 7L8 3M12 7L8 11" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Produto 03 -->
+    <div class="produto-card prod-3 reveal">
+      <div class="produto-img">
+        <div class="produto-img-bg"></div>
+        <div class="produto-tag-novo">Novo</div>
+        <div class="produto-ref">03</div>
+      </div>
+      <div class="produto-info">
+        <div class="produto-genero">Masculino</div>
+        <h3 class="produto-nome">Camisa Boxy Tabaco</h3>
+        <p class="produto-desc">Linho lavado — manga curta, bolso único à esquerda. Botões de casca.</p>
+        <div class="produto-preco">R$ 390</div>
+        <button class="btn-reservar" onclick="reservar(this)">
+          Reservar esta peça
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7H12M12 7L8 3M12 7L8 11" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Produto 04 -->
+    <div class="produto-card prod-4 reveal">
+      <div class="produto-img">
+        <div class="produto-img-bg"></div>
+        <div class="produto-ref">04</div>
+      </div>
+      <div class="produto-info">
+        <div class="produto-genero">Unissex</div>
+        <h3 class="produto-nome">Moletom Cru Essencial</h3>
+        <p class="produto-desc">Cotton Fleece 380g — fit relaxado, punhos canelados duplos.</p>
+        <div class="produto-preco">R$ 460</div>
+        <button class="btn-reservar" onclick="reservar(this)">
+          Reservar esta peça
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 7H12M12 7L8 3M12 7L8 11" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- =====================
+     MANIFESTO
+===================== -->
+<section class="manifesto">
+  <div class="manifesto-label reveal">Sobre nós</div>
+  <div class="manifesto-body reveal">
+    <blockquote class="manifesto-quote">
+      "A roupa certa não precisa <em>gritar</em> para ser vista — ela <em>permanece</em>."
+    </blockquote>
+    <p class="manifesto-text">
+      Vértice Conceito nasceu da convicção de que moda de qualidade não tem gênero. Cada peça é desenvolvida com tempo, com intenção, com o cuidado de quem entende que o que você veste é linguagem antes de ser tecido. Pequenas séries. Materiais selecionados. Cortes pensados para todos os corpos.
+    </p>
+  </div>
+</section>
+
+<!-- =====================
+     CTA FINAL
+===================== -->
+<section class="cta-final">
+  <div class="cta-final-bg">V</div>
+  <div class="cta-final-eyebrow reveal">Coleção limitada — SS 26</div>
+  <h2 class="cta-final-title reveal">
+    Você merece peças<br>feitas <em>para ficar</em>
+  </h2>
+  <p class="cta-final-sub reveal">
+    Entre em contato e reserve antes do lançamento oficial. Atendimento exclusivo para quem chega primeiro.
+  </p>
+  <!-- Substituir href pelo link do WhatsApp ou formulário real -->
+  <a class="cta-branco reveal" href="https://wa.me/5511999999999?text=Olá!%20Quero%20reservar%20uma%20peça%20da%20Vértice%20Conceito." target="_blank" rel="noopener">
+    Quero minha reserva agora
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+    </svg>
+  </a>
+</section>
+
+<!-- =====================
+     FOOTER
+===================== -->
+<footer>
+  <div class="footer-logo">Vértice <span>Conceito</span></div>
+  <nav class="footer-links" aria-label="Links do rodapé">
+    <!-- Substituir hrefs pelos links reais -->
+    <a href="#">Instagram</a>
+    <a href="#">Lookbook</a>
+    <a href="#">Contato</a>
+    <a href="#">Política</a>
+  </nav>
+  <div class="footer-copy">© 2026 Vértice Conceito</div>
+</footer>
+
+<!-- =====================
+     SCRIPTS
+===================== -->
+<script>
+  /* --- Reveal on scroll --- */
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  /* --- Botão Reservar --- */
+  function reservar(btn) {
+    if (btn.classList.contains('reservado')) return;
+    btn.classList.add('reservado');
+    btn.innerHTML = '✓ &nbsp;Reservado';
+    showToast();
+  }
+
+  function showToast() {
+    const toast = document.getElementById('toast');
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 3000);
+  }
+
+  /* --- Header shrink on scroll --- */
+  window.addEventListener('scroll', () => {
+    const header = document.querySelector('header');
+    header.style.padding = window.scrollY > 60 ? '1rem 3rem' : '1.4rem 3rem';
+  });
+</script>
+
+</body>
+</html>
